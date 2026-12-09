@@ -1,0 +1,13 @@
+DataSet/
+related_work/*/paper.pdf
+related_work/*/paper_zh.pdf
+related_work/*/source/
+related_work/*/archive.json
+experiment/*/repo/
+experiment/*/checkpoints/
+experiment/*/*.pt
+*.pdf
+*.orig
+.shot-tmp/
+__pycache__/
+.work/
